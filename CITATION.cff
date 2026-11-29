@@ -3,10 +3,10 @@ message: "If you use this software, please cite it as below."
 authors:
   - family-names: "Sulyan"
     given-names: "Bastien"
-    affiliation: "Sunasty"
-title: "sunasty-tournament-math"
-version: 1.0.1
-date-released: 2026-11-24
+    affiliation: "Sunasty Labs"
+title: "swiss-math"
+version: 1.0.2
+date-released: 2026-11-29
 url: "https://sunasty.com/tournament-calculator/"
 repository-code: "https://github.com/sunasty-labs/tournament-math"
 license: MIT

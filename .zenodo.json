@@ -1,5 +1,5 @@
 {
-  "title": "sunasty-tournament-math: Zero-dependency Swiss Tournament Structure and Tiebreaker Engine",
+  "title": "swiss-math: Zero-dependency Swiss Tournament Structure and Tiebreaker Engine",
   "description": "Zero-dependency JavaScript/TypeScript library implementing Swiss rounds/cut tables, cross-seeded brackets, and Monte-Carlo OMW% tiebreaker simulation.",
   "creators": [
     {
