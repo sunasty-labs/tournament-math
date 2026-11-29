@@ -17,7 +17,7 @@
       "scheme": "url"
     },
     {
-      "identifier": "https://github.com/bsulyan/sunasty-tournament-math",
+      "identifier": "https://github.com/sunasty-labs/tournament-math",
       "relation": "isDerivedFrom",
       "scheme": "url"
     }

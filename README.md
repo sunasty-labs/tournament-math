@@ -1,8 +1,14 @@
 # swiss-math
 
+[![npm version](https://img.shields.io/npm/v/swiss-math.svg)](https://www.npmjs.com/package/swiss-math)
+[![CI](https://github.com/sunasty-labs/tournament-math/actions/workflows/ci.yml/badge.svg)](https://github.com/sunasty-labs/tournament-math/actions/workflows/ci.yml)
+![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+![Dependencies: Zero](https://img.shields.io/badge/dependencies-zero-brightgreen.svg)
+
 Zero-dependency Swiss tournament structure calculator, official TCG round/cut presets (Magic: The Gathering, Pokemon TCG, Yu-Gi-Oh!, Disney Lorcana, One Piece TCG, Flesh & Blood, FIDE Chess, Esports), playoff bracket seed generator, and deterministic Monte-Carlo tiebreaker estimator.
 
-Extracted from the core engine powering [Sunasty Tournament Calculator](https://sunasty.com/tournament-calculator/) and [Sunasty Swiss Tournament Generator](https://sunasty.com/swiss-tournament-generator/).
+- **Documentation**: [Sunasty Labs Docs](https://sunasty-docs.readthedocs.io/en/latest/) (`swiss-math`)
+- **Live Browser Tool**: [Sunasty Tournament Calculator](https://sunasty.com/tournament-calculator/) · [Sunasty Swiss Tournament Generator](https://sunasty.com/swiss-tournament-generator/)
 
 ## Features
 

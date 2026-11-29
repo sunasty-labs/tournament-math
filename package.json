@@ -1,6 +1,6 @@
 {
   "name": "swiss-math",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Zero-dependency Swiss tournament structure calculator, official TCG preset tables (Magic, Pokemon, Yu-Gi-Oh, Lorcana, One Piece, Flesh & Blood), bracket builder, and Monte-Carlo tiebreaker simulator.",
   "type": "module",
   "main": "./index.js",
@@ -36,17 +36,18 @@
     "tiebreaker",
     "omw",
     "top-cut",
-    "bracket"
+    "bracket",
+    "zero-dependencies"
   ],
   "author": "Sunasty <https://sunasty.com>",
   "license": "MIT",
   "homepage": "https://sunasty.com/tournament-calculator/",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/bsulyan/sunasty-tournament-math.git"
+    "url": "git+https://github.com/sunasty-labs/tournament-math.git"
   },
   "bugs": {
-    "url": "https://github.com/bsulyan/sunasty-tournament-math/issues"
+    "url": "https://github.com/sunasty-labs/tournament-math/issues"
   },
   "engines": {
     "node": ">=18.0.0"
