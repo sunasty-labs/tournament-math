@@ -54,7 +54,7 @@ console.log('Top 8 probability:', probRankAtMost(sim, 8));
 | Export | Description |
 | :--- | :--- |
 | `getPreset(id)` / `ALL_PRESETS` / `PRESETS` / `SPORT_PRESETS` | Looks up exact preset IDs (`'mtg'`, `'pokemon'`, `'ygo-local'`, `'ygo-ots'`, `'ygo-regional'`, `'ygo-ycs'`, `'ygo-national'`, `'ygo-continental'`, `'lorcana'`, `'one-piece'`, `'fab'`, `'generic'`, `'chess-fide'`, `'table-tennis'`, `'esports-swiss-bo1'`, `'esports-swiss-bo3'`). |
-| `resolveTournamentGameParam(raw)` / `parseTournamentLocationGame(search, hash)` | Normalizes game alias parameters (e.g. `'yugioh'`) into canonical preset IDs. |
+| `resolveTournamentGameParam(raw)` / `parseTournamentLocationGame(search, hash)` | Normalizes URL `?game=` alias parameters (e.g. `'magic'` -> `'mtg'`, `'yugioh'` -> `'yugioh'`, `'chess'` -> `'chess'`, `'esports'` -> `'esports'`) into normalized URL game tokens (or `null`), not exact `getPreset(id)` IDs. |
 | `computeStructure(preset, players, territory?, overrides?)` | Computes rounds, cut size, invite spots (`resolveInviteSpots`), Day 2 rules (`resolveDayTwo`), and expected win/loss field buckets. |
 | `exportScheduleCsv(structure)` / `exportScheduleText(structure)` | Exports calculated field standings tables to CSV or plain text. |
 | `exportBracketCsv(cutSize)` / `exportBracketText(cutSize)` | Generates single-elimination top-cut pairings with BYE slots. |

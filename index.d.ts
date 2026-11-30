@@ -127,9 +127,9 @@ export declare function resolveStep(table: readonly StepRow[], players: number):
 export declare function resolveDayTwo(preset: Preset, players: number): DayTwoRow | null;
 /** Computes Yu-Gi-Oh! WCQ points awarded for 1st place, or `null` when unsupported. */
 export declare function wcqPointsFirst(preset: Preset, players: number, territory?: Territory): number | null;
-/** Maps URL game aliases (e.g. `'yugioh'`) to a canonical preset ID. */
+/** Normalizes URL `?game=` aliases (e.g. `'magic'` -> `'mtg'`, `'yugioh'` -> `'yugioh'`) into canonical URL game tokens, or `null`. */
 export declare function resolveTournamentGameParam(raw: string | null | undefined): string | null;
-/** Extracts the normalized game preset ID from URL search/hash parameters. */
+/** Extracts and normalizes the URL `?game=` token from search/hash parameters, or `null`. */
 export declare function parseTournamentLocationGame(search: string, hash: string): string | null;
 /** Computes exact binomial coefficient `C(n, k)`. */
 export declare function binomial(n: number, k: number): number;
