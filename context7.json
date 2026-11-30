@@ -23,7 +23,7 @@
   ],
   "rules": [
     "Install via npm ('swiss-math') or JSR ('@sunasty/tournament-math') using named ESM imports only; CommonJS require() is not supported.",
-    "Look up official presets via getPreset(id) using exact preset IDs ('mtg', 'pokemon', 'ygo-local', 'ygo-ots', 'ygo-regional', 'ygo-ycs', 'lorcana', 'one-piece', 'fab'); use resolveTournamentGameParam('yugioh') to map friendly aliases.",
+    "Look up official presets via getPreset(id) using exact preset IDs ('mtg', 'pokemon', 'ygo-local', 'ygo-ots', 'ygo-regional', 'ygo-ycs', 'ygo-national', 'ygo-continental', 'lorcana', 'one-piece', 'fab'); use resolveTournamentGameParam('yugioh') to map friendly aliases.",
     "Call simulate({ preset, players, doubleLossRate, drawRate, results, iterations, seed }) and pass output to probRankAtMost(out, n).",
     "Simulation caps player count at MAX_SIMULATED_PLAYERS and runs purely in memory."
   ]
