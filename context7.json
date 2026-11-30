@@ -1,9 +1,26 @@
 {
   "$schema": "https://context7.com/schema/context7.json",
+  "url": "https://context7.com/sunasty-labs/tournament-math",
+  "public_key": "pk_U16dvabCnp1AOHnOlbmeM",
   "projectTitle": "swiss-math",
   "description": "Zero-dependency Swiss tournament structure calculator, official TCG round/cut presets, bracket generator, and Monte-Carlo tiebreaker simulator.",
-  "excludeFolders": ["src", "test", "tests", "dist", "coverage", "node_modules", ".github", "skills"],
-  "excludeFiles": ["CHANGELOG.md", "LICENSE", "LICENSE.md", "SECURITY.md", "SKILL.md"],
+  "excludeFolders": [
+    "src",
+    "test",
+    "tests",
+    "dist",
+    "coverage",
+    "node_modules",
+    ".github",
+    "skills"
+  ],
+  "excludeFiles": [
+    "CHANGELOG.md",
+    "LICENSE",
+    "LICENSE.md",
+    "SECURITY.md",
+    "SKILL.md"
+  ],
   "rules": [
     "Install via npm ('swiss-math') or JSR ('@sunasty/tournament-math') using named ESM imports only; CommonJS require() is not supported.",
     "Look up official presets via getPreset(id) using exact preset IDs ('mtg', 'pokemon', 'ygo-local', 'ygo-ots', 'ygo-regional', 'ygo-ycs', 'lorcana', 'one-piece', 'fab'); use resolveTournamentGameParam('yugioh') to map friendly aliases.",
